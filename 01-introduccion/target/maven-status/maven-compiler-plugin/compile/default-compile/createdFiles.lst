@@ -1,0 +1,7 @@
+com\universidad\cleanarch\m01\orden\domain\Student.class
+com\universidad\cleanarch\m01\caos\StudentGodService.class
+com\universidad\cleanarch\m01\orden\application\StudentNotFoundException.class
+com\universidad\cleanarch\m01\orden\adapter\StudentConsoleAdapter.class
+com\universidad\cleanarch\m01\orden\application\GetStudentUseCase.class
+com\universidad\cleanarch\m01\orden\application\StudentRepository.class
+com\universidad\cleanarch\m01\orden\application\GetStudentService.class

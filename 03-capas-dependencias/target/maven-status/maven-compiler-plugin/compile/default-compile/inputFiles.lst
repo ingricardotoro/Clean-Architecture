@@ -1,0 +1,6 @@
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\correcto\adapter\CourseJpaAdapter.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\correcto\application\CourseRepository.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\correcto\application\GetCoursesService.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\correcto\domain\Course.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\violation\CourseUseCase.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\03-capas-dependencias\src\main\java\com\universidad\cleanarch\m03\violation\FakeCourseJpaAdapter.java

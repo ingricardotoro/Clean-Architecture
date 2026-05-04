@@ -1,0 +1,9 @@
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\command\EnrollStudentCommand.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\command\RegisterStudentCommand.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\port\input\EnrollStudentUseCase.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\port\input\RegisterStudentUseCase.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\port\output\CourseRepository.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\port\output\StudentRepository.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\application\service\RegisterStudentService.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\domain\Course.java
+C:\Users\MARVIN\OneDrive\Documentos\proyectos\TESTING\arquitectura limpia\05-casos-de-uso\src\main\java\com\universidad\cleanarch\m05\domain\Student.java

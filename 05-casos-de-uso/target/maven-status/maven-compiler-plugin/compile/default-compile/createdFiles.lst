@@ -1,0 +1,9 @@
+com\universidad\cleanarch\m05\application\port\input\RegisterStudentUseCase.class
+com\universidad\cleanarch\m05\application\command\EnrollStudentCommand.class
+com\universidad\cleanarch\m05\application\port\input\EnrollStudentUseCase.class
+com\universidad\cleanarch\m05\application\port\output\CourseRepository.class
+com\universidad\cleanarch\m05\application\command\RegisterStudentCommand.class
+com\universidad\cleanarch\m05\domain\Student.class
+com\universidad\cleanarch\m05\domain\Course.class
+com\universidad\cleanarch\m05\application\port\output\StudentRepository.class
+com\universidad\cleanarch\m05\application\service\RegisterStudentService.class

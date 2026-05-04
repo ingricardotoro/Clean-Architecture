@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.universidad.cleanarch</groupId>
+        <artifactId>uni-clean-arch</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>01-introduccion</artifactId>
+    <name>Módulo 01 :: Introducción a Clean Architecture</name>
+
+    <!--
+        Este módulo no tiene dependencias adicionales.
+        Es código Java puro que muestra el contraste entre
+        código sin arquitectura (caos) y código organizado (orden).
+    -->
+</project>

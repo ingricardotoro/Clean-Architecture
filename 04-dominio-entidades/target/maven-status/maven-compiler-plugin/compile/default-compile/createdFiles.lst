@@ -1,0 +1,7 @@
+com\universidad\cleanarch\m04\domain\model\Enrollment.class
+com\universidad\cleanarch\m04\domain\model\Student.class
+com\universidad\cleanarch\m04\domain\valueobject\GradePoint.class
+com\universidad\cleanarch\m04\domain\model\Course.class
+com\universidad\cleanarch\m04\domain\valueobject\Email.class
+com\universidad\cleanarch\m04\domain\model\Enrollment$EnrollmentStatus.class
+com\universidad\cleanarch\m04\domain\exception\CourseFullException.class

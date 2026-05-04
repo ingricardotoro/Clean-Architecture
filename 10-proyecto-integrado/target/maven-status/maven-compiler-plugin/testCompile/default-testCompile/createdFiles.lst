@@ -1,0 +1,5 @@
+com\universidad\cleanarch\adapter\StudentJpaAdapterTest.class
+com\universidad\cleanarch\application\RegisterStudentServiceTest.class
+com\universidad\cleanarch\domain\StudentTest.class
+com\universidad\cleanarch\application\EnrollStudentServiceTest.class
+com\universidad\cleanarch\domain\CourseTest.class

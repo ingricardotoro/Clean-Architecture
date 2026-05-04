@@ -1,0 +1,6 @@
+com\universidad\cleanarch\m03\correcto\domain\Course.class
+com\universidad\cleanarch\m03\correcto\adapter\CourseJpaAdapter.class
+com\universidad\cleanarch\m03\correcto\application\CourseRepository.class
+com\universidad\cleanarch\m03\violation\FakeCourseJpaAdapter.class
+com\universidad\cleanarch\m03\correcto\application\GetCoursesService.class
+com\universidad\cleanarch\m03\violation\CourseUseCase.class
